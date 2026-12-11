@@ -2,7 +2,7 @@
 
 Find the focus distance that keeps everything from half the hyperfocal distance to infinity acceptably sharp — worked for real lenses and apertures.
 
-Free tool: https://theyieldgrid.com/hyperfocal-distance-calculator/
+Free tool: [The Yield Grid](https://theyieldgrid.com/hyperfocal-distance-calculator/)
 
 ## 1. 50mm lens at f/8, full-frame
 
@@ -22,6 +22,4 @@ The wider lens pulls the hyperfocal point in from 10.47 m to 2.42 m — the fore
 
 ## Try it
 
-Run your own lens, aperture and sensor through the calculator for the exact figure:
-
-https://theyieldgrid.com/hyperfocal-distance-calculator/
+Run your own lens, aperture and sensor through the calculator for the exact figure.
